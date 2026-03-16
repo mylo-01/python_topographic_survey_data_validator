@@ -1,0 +1,130 @@
+
+        <!DOCTYPE html>
+        <html lang="zh-CN">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>测量数据验证报告</title>
+            <style>
+                body { font-family: 'Microsoft YaHei', sans-serif; margin: 20px; }
+                .header { text-align: center; margin-bottom: 30px; }
+                .status-badge { 
+                    padding: 8px 20px; 
+                    border-radius: 20px; 
+                    color: white; 
+                    font-weight: bold;
+                    display: inline-block;
+                }
+                .summary-box { 
+                    background: #f8f9fa; 
+                    padding: 20px; 
+                    border-radius: 8px;
+                    margin-bottom: 20px;
+                }
+                .result-item { 
+                    margin: 10px 0; 
+                    padding: 15px; 
+                    border-radius: 5px;
+                    border-left: 4px solid;
+                }
+                .error { border-color: #dc3545; background: #f8d7da; }
+                .warning { border-color: #ffc107; background: #fff3cd; }
+                .info { border-color: #17a2b8; background: #d1ecf1; }
+                table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+                th, td { border: 1px solid #dee2e6; padding: 8px; text-align: left; }
+                th { background: #e9ecef; }
+            </style>
+        </head>
+        <body>
+            <div class="header">
+                <h1>土木工程测量数据验证报告</h1>
+                <p>依据标准: GB 50026-2020 《工程测量规范》</p>
+                <p>生成时间: 2026-03-16 16:57:50</p>
+                <div class="status-badge" style="background-color: #ffc107;">
+                    总体结论: 有警告
+                </div>
+            </div>
+            
+            <div class="summary-box">
+                <h3>数据概览</h3>
+                <p>总点数: 5 | 有效点数: 5</p>
+                <p>错误数: 0 | 警告数: 2 | 提示数: 1</p>
+            </div>
+            
+            <h3>验证结果详情</h3>
+        
+            <div class="result-item warning">
+                <strong>[警告] 重复点号检测</strong>
+                <p>发现 1 个重复点号</p>
+                <p><strong>规范条文:</strong> GB 50026-2020 第4.1.3条</p>
+                <p><strong>整改建议:</strong> 修改重复的点号，确保每个点具有唯一标识</p>
+                <p><strong>关联点:</strong> P001</p>
+            </div>
+            
+            <div class="result-item warning">
+                <strong>[警告] 相邻点距离验证</strong>
+                <p>发现 1 组相邻点距离小于 0.1m (限差: > 0.1m)</p>
+                <p><strong>规范条文:</strong> GB 50026-2020 第5.3.3条</p>
+                <p><strong>整改建议:</strong> 检查点是否重复测量或坐标输入错误</p>
+                <p><strong>关联点:</strong> P001-P001</p>
+            </div>
+            
+            <div class="result-item info">
+                <strong>[提示] 闭合差精度验证</strong>
+                <p>二级导线闭合差 1.0mm 符合要求 (实测: 1.0) (限差: ≤ ±10.0mm)</p>
+                <p><strong>规范条文:</strong> GB 50026-2020 第6.3.2条</p>
+                <p><strong>整改建议:</strong> 闭合差合格，数据精度满足规范要求</p>
+                
+            </div>
+            
+            <h3>有效数据预览</h3>
+            <table>
+                <tr>
+                    <th>点号</th>
+                    <th>X坐标</th>
+                    <th>Y坐标</th>
+                    <th>高程(Z)</th>
+                </tr>
+        
+                <tr>
+                    <td>P001</td>
+                    <td>100.0000</td>
+                    <td>100.0000</td>
+                    <td>50.0000</td>
+                </tr>
+            
+                <tr>
+                    <td>P002</td>
+                    <td>150.0000</td>
+                    <td>120.0000</td>
+                    <td>50.5000</td>
+                </tr>
+            
+                <tr>
+                    <td>P003</td>
+                    <td>200.0000</td>
+                    <td>100.0000</td>
+                    <td>50.3000</td>
+                </tr>
+            
+                <tr>
+                    <td>P004</td>
+                    <td>150.0000</td>
+                    <td>80.0000</td>
+                    <td>50.1000</td>
+                </tr>
+            
+                <tr>
+                    <td>P001</td>
+                    <td>100.0000</td>
+                    <td>100.0000</td>
+                    <td>50.0010</td>
+                </tr>
+            
+            </table>
+            <p style="text-align: center; margin-top: 30px; color: #6c757d;">
+                本报告由土木工程测量数据验证系统自动生成
+            </p>
+        </body>
+        </html>
+        
